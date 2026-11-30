@@ -1,6 +1,6 @@
 cask "claude-meter" do
-  version "1.8.3"
-  sha256 "6b2a74bfcf64869eb19b3d55f07e5753805bd9bd0f5df9efa72c207b3f90d6f6"
+  version "1.9.0"
+  sha256 "335d5bc95ce0061b551f9606767a07835b6e1c39a42f7213fc2371b38883d253"
 
   url "https://github.com/EVAtiter/ClaudeMeter-release/releases/download/v#{version}/Claude-Meter-#{version}.zip"
   name "Claude Meter"
