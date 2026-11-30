@@ -38,7 +38,7 @@ All apps are for Apple Silicon (arm64) only.
 | [Exif-Renamer](https://github.com/EVAtiter/exif-renamer-release) | Renames photos and videos by their capture date (installs exiftool and php automatically) | `exif-renamer` | 13 or later |
 | [FinderAlertMover](https://github.com/EVAtiter/FinderAlertMover-release) | Moves Finder confirmation dialogs near the mouse cursor | `finderalertmover` | 27.2 or later |
 | [Fuel Level Plus](https://github.com/EVAtiter/fuel-level-release) | Shows free memory as a fuel gauge, plus a battery thermometer and a power meter | `fuel-level-plus` | 14 or later |
-| [Gauge Box](https://github.com/EVAtiter/GaugeBox-release) | Shows your Mac's stats on an iPhone or iPad and controls the Mac from buttons on it (with the Gauge Box iPhone / iPad app) | `gauge-box` | 15 or later |
+| [Gauge Box Station](https://github.com/EVAtiter/GaugeBox-release) | Shows your Mac's stats on an iPhone or iPad and controls the Mac from buttons on it (with the Gauge Box iPhone / iPad app) | `gauge-box` | 15 or later |
 | [Gigant Monitor Plus](https://github.com/EVAtiter/gigant-monitor-support) | A menu bar app that shows system activity on liquid meters | `gigant-monitor-plus` | 14 or later |
 | [GigantSaver](https://github.com/EVAtiter/gigant-saver-release) | A liquid meter screen saver | `gigant-saver` | 14 or later |
 | [mirne mobile](https://github.com/EVAtiter/mirne-mobile) | Unofficial client for a nasne: program guide, recording schedules, and playback of recordings and live broadcasts (Japanese UI) | `mirne-mobile` | 15 or later |
