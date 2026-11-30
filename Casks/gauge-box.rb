@@ -1,9 +1,9 @@
 cask "gauge-box" do
-  version "1.0.2"
-  sha256 "2f8679b2ece61b49718f5ed132a02140fae48911991aa6cbfee561610f0349c7"
+  version "1.1.0"
+  sha256 "b0c360b499fe53a0795472accda79700faa481bab00c624b507362c033954ad4"
 
-  url "https://github.com/EVAtiter/GaugeBox-release/releases/download/v#{version}/GaugeBox-#{version}.zip"
-  name "Gauge Box"
+  url "https://github.com/EVAtiter/GaugeBox-release/releases/download/v#{version}/GaugeBoxStation-#{version}.zip"
+  name "Gauge Box Station"
   desc "System gauges and remote buttons on an iPhone or iPad"
   homepage "https://github.com/EVAtiter/GaugeBox-release"
 
@@ -15,7 +15,7 @@ cask "gauge-box" do
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
-  app "Gauge Box.app"
+  app "Gauge Box Station.app"
 
   uninstall launchctl: "com.slack-kingdom.gaugebox.agent",
             quit:      [
