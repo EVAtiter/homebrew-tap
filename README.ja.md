@@ -38,7 +38,7 @@ brew trust --cask evatiter/tap/<cask 名>
 | [Exif-Renamer](https://github.com/EVAtiter/exif-renamer-release) | 撮影日時で写真・動画のファイル名を付け直す（exiftool と php を自動で入れる） | `exif-renamer` | macOS 13 以降 |
 | [FinderAlertMover](https://github.com/EVAtiter/FinderAlertMover-release) | Finder の確認ダイアログを、マウスカーソルの近くへ移す | `finderalertmover` | macOS 27.2 以降 |
 | [Fuel Level Plus](https://github.com/EVAtiter/fuel-level-release) | 空きメモリーを燃料計で表示する（バッテリー温度計・消費電力計つき） | `fuel-level-plus` | macOS 14 以降 |
-| [Gauge Box](https://github.com/EVAtiter/GaugeBox-release) | Mac の状態を iPhone・iPad に計器盤で出し、iPhone・iPad のボタンで Mac を操作する（iPhone・iPad 用の Gauge Box と組で使う） | `gauge-box` | macOS 15 以降 |
+| [Gauge Box Station](https://github.com/EVAtiter/GaugeBox-release) | Mac の状態を iPhone・iPad に計器盤で出し、iPhone・iPad のボタンで Mac を操作する（iPhone・iPad 用の Gauge Box と組で使う） | `gauge-box` | macOS 15 以降 |
 | [Gigant Monitor Plus](https://github.com/EVAtiter/gigant-monitor-support) | システムの状況を液体メーターで表示するメニューバーアプリ | `gigant-monitor-plus` | macOS 14 以降 |
 | [GigantSaver](https://github.com/EVAtiter/gigant-saver-release) | 液体メーターのスクリーンセーバー | `gigant-saver` | macOS 14 以降 |
 | [mirne mobile](https://github.com/EVAtiter/mirne-mobile) | nasne の番組表・録画予約・録画とライブ放送の視聴（非公式） | `mirne-mobile` | macOS 15 以降 |
