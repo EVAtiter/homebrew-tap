@@ -1,6 +1,6 @@
 cask "gauge-box" do
-  version "1.1.0"
-  sha256 "b0c360b499fe53a0795472accda79700faa481bab00c624b507362c033954ad4"
+  version "1.2.0"
+  sha256 "807340082890740612628e6780815e087f6e77a0ed567552e24d3d9896b90025"
 
   url "https://github.com/EVAtiter/GaugeBox-release/releases/download/v#{version}/GaugeBoxStation-#{version}.zip"
   name "Gauge Box Station"
