@@ -1,6 +1,6 @@
 cask "sendblocker" do
-  version "1.0.10"
-  sha256 "5bc96c080f27040b294375339334baff8d253196bce9c3091e92fe3b1486275a"
+  version "1.1.0"
+  sha256 "aa00991f45468e3cf2f5d23c08ac3dfefb7e4aa6cf10b36cf6457dd9105c801e"
 
   url "https://github.com/EVAtiter/SendBlocker-release/releases/download/v#{version}/SendBlocker-#{version}.zip"
   name "SendBlocker"
