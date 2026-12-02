@@ -1,6 +1,6 @@
 cask "cmdpath" do
-  version "1.1.2"
-  sha256 "2eaf932c3ed5408376e6c557fe9295186605083c8ff9d0cc52efda8a1f3b01d3"
+  version "1.2.0"
+  sha256 "7c97062a293c35c344fe36f4fe3e50b3af477ea2d4a67aac3f8d66eaf308c64f"
 
   url "https://github.com/EVAtiter/CmdPath-release/releases/download/v#{version}/CmdPath-#{version}.zip"
   name "CmdPath"
