@@ -1,6 +1,6 @@
 cask "commandotab" do
-  version "1.3.0"
-  sha256 "59e661648d8a39b4034feaae61ba43767c1ccfe963e6e20a1fda9fc095270896"
+  version "1.4.0"
+  sha256 "5dd0b4988c94b26d833ed7da334c11586da708af0ac80f57289e8831ff401b70"
 
   url "https://github.com/EVAtiter/CommandoTab-release/releases/download/v#{version}/CommandoTab-#{version}.zip"
   name "CommandoTab"
