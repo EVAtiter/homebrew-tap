@@ -1,6 +1,6 @@
 cask "fuel-level-plus" do
-  version "2.17.0"
-  sha256 "0fb3f7de17d30470621ad68d62b85502cede3121c6680a8d6c62ad249d33f1e2"
+  version "2.18.0"
+  sha256 "4355f905baf02832f9a92e0679bfb9763170b21ad9d6481bbcb72faec2cadc0c"
 
   url "https://github.com/EVAtiter/fuel-level-release/releases/download/v#{version}/Fuel-Level-Plus-#{version}.zip"
   name "Fuel Level Plus"
