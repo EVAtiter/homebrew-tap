@@ -1,6 +1,6 @@
 cask "finderalertmover" do
-  version "1.2.6"
-  sha256 "2903a71f5c94d8a66b6e69043d7e854fda524af3322271e41caf19997e616777"
+  version "1.3.0"
+  sha256 "11069ecab94b8d7c5b836ff6ba27b50a69598dd10001c5c2fa17ad314d465b74"
 
   url "https://github.com/EVAtiter/FinderAlertMover-release/releases/download/v#{version}/FinderAlertMover-#{version}.zip"
   name "FinderAlertMover"
