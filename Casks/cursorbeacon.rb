@@ -1,6 +1,6 @@
 cask "cursorbeacon" do
-  version "1.7.1"
-  sha256 "ee173e033df8c62301ffa6a5ca5c716962a42def0cc5d9ad00c2c00cc0d13949"
+  version "1.8.0"
+  sha256 "2b30a1f1285b3e9eb8c1e7fd326594cb4ee6e69af0912308c55eb6daa52936bb"
 
   url "https://github.com/EVAtiter/CursorBeacon-release/releases/download/v#{version}/CursorBeacon-#{version}.zip"
   name "CursorBeacon"
