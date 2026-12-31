@@ -1,6 +1,6 @@
 cask "mirne-mobile" do
-  version "1.10.3"
-  sha256 "f4bb2ec50021185460f28789688158bf126d57c03c040e6b41ed9fa5971bf798"
+  version "1.10.4"
+  sha256 "5230e4d9596acffcf9b461e4cb1f436498726a4e4e2007290cfa03cc89df2f42"
 
   url "https://github.com/EVAtiter/mirne-mobile/releases/download/v#{version}/mirne-mobile-#{version}.zip"
   name "mirne mobile"
