@@ -1,6 +1,6 @@
 cask "tachometer" do
-  version "1.14.1"
-  sha256 "5598a8a5a1a95eae50be19aa3ceac3620d046eeba62b012b7ab6e18e3d553222"
+  version "1.14.2"
+  sha256 "8c5b6827dd22c11e9a23e9997971a3d974690073321d3934960f39487685e406"
 
   url "https://github.com/EVAtiter/tachometer-release/releases/download/v#{version}/Tachometer-Plus-#{version}.zip"
   name "Tachometer Plus"
