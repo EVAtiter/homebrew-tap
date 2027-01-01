@@ -1,6 +1,6 @@
 cask "gigant-monitor-plus" do
-  version "2.5.9"
-  sha256 "2b00b983389d69ae5921ac3b1e4603827c2da015059419a29870a67270b58a98"
+  version "2.5.10"
+  sha256 "b8c5b95267fe3bbc7d7b4f3cf68e8fd0913c175662265cd79359932b45033542"
 
   url "https://github.com/EVAtiter/gigant-monitor-pro-release/releases/download/v#{version}/Gigant-Monitor-Plus-#{version}.zip"
   name "Gigant Monitor Plus"
